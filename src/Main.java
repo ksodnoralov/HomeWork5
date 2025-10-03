@@ -37,39 +37,16 @@ public class Main {
         System.out.println(" ");
         System.out.println("Задача 3.");
         int year = 2021;
-        switch (year) {
-            case 2000:
-            case 2004:
-            case 2008:
-            case 2012:
-            case 2016:
-            case 2020:
-            case 2024:
-                System.out.println(year + " год является високосным!");
-                break;
-            case 2001:
-            case 2002:
-            case 2003:
-            case 2005:
-            case 2006:
-            case 2007:
-            case 2009:
-            case 2010:
-            case 2011:
-            case 2013:
-            case 2014:
-            case 2015:
-            case 2017:
-            case 2018:
-            case 2019:
-            case 2021:
-            case 2022:
-            case 2023:
-            case 2025:
-                System.out.println(year + " год не является високосным!");
-                break;
-            default:
-                System.out.println();
+        if (year <= 1584) {
+            System.out.println("Високосный год пока не придуман");
+        } else if (year % 400 == 0) {
+            System.out.println("Год является високосным");
+        } else if (year % 100 == 0) {
+            System.out.println("Год не является високосным");
+        } else if (year % 4 == 0) {
+            System.out.println("Год является високосным");
+        } else {
+            System.out.println("Год не является високосным");
         }
 
 
