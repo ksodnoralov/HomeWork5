@@ -1,6 +1,47 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
+
+    public static void pritntLeapYear (int whatYear) {
+        if (whatYear <= 1584) {
+            System.out.println("Високосный год пока не придуман");
+        } else if (whatYear % 400 == 0) {
+            System.out.println("Год является високосным");
+        } else if (whatYear % 100 == 0) {
+            System.out.println("Год не является високосным");
+        } else if (whatYear % 4 == 0) {
+            System.out.println("Год является високосным");
+        } else {
+            System.out.println("Год не является високосным");
+        }
+    }
+
+    public static void printOSAndVersion (int typeOS, int phoneYear) {
+        if (phoneYear <= 2015 && typeOS == 1) {
+            System.out.println("Установите облегченную версию приложения для Android по ссылке...");
+        } else if (phoneYear <= 2015 && typeOS == 0) {
+            System.out.println("Установите облегченную версию приложения для iOS по ссылке...");
+        } else if (phoneYear > 2015 && typeOS == 1) {
+            System.out.println("Установите версию приложения на Android по ссылке .... ");
+        } else if (phoneYear > 2015 && typeOS == 0) {
+            System.out.println("Установите версию приложения на iOS по ссылке .... ");
+        } else {
+            System.out.println("Ошибка.");
+        }
+    }
+
+    public static int calculateDeliveryDays (int distance) {
+        if (distance < 20) {
+            return 1;
+        } else if (distance >= 20 && distance <60) {
+            return 2;
+        } else if (distance >= 60 && distance <= 100) {
+            return 3;
+        } else {
+            return -1;
+        }
+    }
+
     public static void main(String[] args) {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
@@ -21,45 +62,22 @@ public class Main {
         System.out.println(" ");
         System.out.println("Задача 2");
         int clientDeviceYear = 2015;
-        if (clientDeviceYear <= 2015 && clientOS == 1) {
-            System.out.println("Установите облегченную версию приложения для Android по ссылке...");
-        } else if (clientDeviceYear <= 2015 && clientOS == 0) {
-            System.out.println("Установите облегченную версию приложения для iOS по ссылке...");
-        } else if (clientDeviceYear > 2015 && clientOS == 1) {
-            System.out.println("Установите версию приложения на Android по ссылке .... ");
-        } else if (clientDeviceYear > 2015 && clientOS == 0) {
-            System.out.println("Установите версию приложения на iOS по ссылке .... ");
-        } else {
-            System.out.println("Ошибка.");
-        }
+        printOSAndVersion(clientOS, clientDeviceYear);
 
         //Задание 3//
         System.out.println(" ");
         System.out.println("Задача 3.");
         int year = 2021;
-        if (year <= 1584) {
-            System.out.println("Високосный год пока не придуман");
-        } else if (year % 400 == 0) {
-            System.out.println("Год является високосным");
-        } else if (year % 100 == 0) {
-            System.out.println("Год не является високосным");
-        } else if (year % 4 == 0) {
-            System.out.println("Год является високосным");
-        } else {
-            System.out.println("Год не является високосным");
-        }
+        pritntLeapYear(year);
 
 
         //Задание 4//
         System.out.println(" ");
         System.out.println("Задача 4");
-        int deliveryDistanse = 100;
-        if (deliveryDistanse < 20) {
-            System.out.println("Потребуется дней: 1");
-        } else if (deliveryDistanse >= 20 && deliveryDistanse <60) {
-            System.out.println("Потребуется дней: 2");
-        } else if (deliveryDistanse >= 60 && deliveryDistanse <= 100) {
-            System.out.println("Потребуется дней: 3");
+        int deliveryDistanse = 95;
+        int deliveryDaysToclient = calculateDeliveryDays(deliveryDistanse);
+        if (deliveryDaysToclient > 0) {
+            System.out.println("Для доставки требуется дней: " + deliveryDaysToclient);
         } else {
             System.out.println("Доставки нет.");
         }
