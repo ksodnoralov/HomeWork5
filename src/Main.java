@@ -2,7 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
 
-    public static void pritntLeapYear (int whatYear) {
+    public static void printLeapYear (int whatYear) {
         if (whatYear <= 1584) {
             System.out.println("Високосный год пока не придуман");
         } else if (whatYear % 400 == 0) {
@@ -22,7 +22,7 @@ public class Main {
         } else if (phoneYear <= 2015 && typeOS == 0) {
             System.out.println("Установите облегченную версию приложения для iOS по ссылке...");
         } else if (phoneYear > 2015 && typeOS == 1) {
-            System.out.println("Устанщoвите версию приложения на Android по ссылке .... ");
+            System.out.println("Устанoвите версию приложения на Android по ссылке .... ");
         } else if (phoneYear > 2015 && typeOS == 0) {
             System.out.println("Установите версию приложения на iOS по ссылке .... ");
         } else {
@@ -68,14 +68,14 @@ public class Main {
         System.out.println(" ");
         System.out.println("Задача 3.");
         int year = 2021;
-        pritntLeapYear(year);
+        printLeapYear(year);
 
 
         //Задание 4//
         System.out.println(" ");
         System.out.println("Задача 4");
-        int deliveryDistanse = 95;
-        int deliveryDaysToclient = calculateDeliveryDays(deliveryDistanse);
+        int deliveryDistance = 95;
+        int deliveryDaysToclient = calculateDeliveryDays(deliveryDistance);
         if (deliveryDaysToclient > 0) {
             System.out.println("Для доставки требуется дней: " + deliveryDaysToclient);
         } else {
