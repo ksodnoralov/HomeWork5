@@ -22,7 +22,7 @@ public class Main {
         } else if (phoneYear <= 2015 && typeOS == 0) {
             System.out.println("Установите облегченную версию приложения для iOS по ссылке...");
         } else if (phoneYear > 2015 && typeOS == 1) {
-            System.out.println("Установите версию приложения на Android по ссылке .... ");
+            System.out.println("Устанщoвите версию приложения на Android по ссылке .... ");
         } else if (phoneYear > 2015 && typeOS == 0) {
             System.out.println("Установите версию приложения на iOS по ссылке .... ");
         } else {
